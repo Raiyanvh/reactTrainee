@@ -1,0 +1,24 @@
+.persistent{
+    display: block;
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.error-textarea{
+    background-color: orange;
+    text-align: center;
+    margin: 10px;
+    color: red;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+.time-textarea {
+    color: green;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 10px;
+}

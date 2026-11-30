@@ -1,0 +1,15 @@
+.container-box{
+    border: 1px solid gold;
+    padding: 5px;
+    margin: 15px;
+}
+
+/* 10. DOM Element */
+.serach > *{
+    display: block;
+    margin: 20px 0;
+}
+
+.serach > input {
+    padding: 5px 9px;
+}
