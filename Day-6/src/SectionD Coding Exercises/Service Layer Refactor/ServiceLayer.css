@@ -1,0 +1,31 @@
+.service-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px;
+}
+
+.service-list .card-user-second{
+    padding: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.294);
+    border-radius: 7px;
+}
+
+.card-user-second .img{
+    display: grid;
+    place-items: center;
+    text-align: center;
+}
+
+.card-user-second .img h2{
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    background-color: cornflowerblue;
+    margin-bottom: 10px;
+    border-radius: 50%;
+}
+
+.card-user-second .content > *{
+    margin: 5px 0;
+}
