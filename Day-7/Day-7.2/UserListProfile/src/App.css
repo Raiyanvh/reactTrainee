@@ -1,0 +1,106 @@
+.navbar-user{
+    display: flex;
+    align-items: center;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.251);
+    padding: 10px 0;
+}
+
+.navbar-user a{
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 0 5px;
+    color: black;
+}
+
+.navbar-user a.active{
+    background-color: lightgreen;
+}
+
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: cadetblue;
+}
+
+/* user-list grid */
+
+.user h1{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.user-list{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.user-list .user-card {
+    background-color: rgb(124, 220, 206);
+    border-radius: 7px;
+    box-shadow: 0 0 4px rgb(206, 238, 158);
+    padding: 10px;
+    margin: 10px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.user-card .img-contain {
+    width: 100%;
+    text-align: center;
+}
+
+.img-contain img{
+    width: 100%;
+}
+
+.user-card .content{
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    padding: 10px 15px;
+    background-color: rgba(0, 0, 0, 0.445);
+    color: white;
+    transform: translateY(50px);
+    transition: transform 0.5s ease;
+}
+
+.user-card:hover .content{
+    transform: translateY(10px);
+}
+
+.user-card .badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border-radius: 30px;
+    display: inline-block;
+    padding: 7px 15px;
+    background-color: rgba(0, 128, 0, 0.474);
+    color: rgb(41, 39, 39);
+    font-weight: 700;
+}
+
+/* userDetail */
+
+.detail-container{
+    width: min(100% - 30px, 300px);
+    box-shadow: 0 0 10px rgb(255, 255, 255);
+    margin: 0 auto;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+.detail-container button{
+    display: block;
+}
+
+.detail-container .img-detail{
+    text-align: center;
+}
+
+.detail-container .content-detail > *{
+    margin: 10px 0;
+}
