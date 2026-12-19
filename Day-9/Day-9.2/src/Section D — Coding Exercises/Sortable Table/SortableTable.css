@@ -1,0 +1,79 @@
+.sortable-table {
+  width: min(100%, 900px);
+  margin: 2rem auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  border: 1px solid #dce3ee;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(20 35 65 / 8%);
+  color: #243047;
+  padding: 10px;
+}
+
+.sortable-table caption {
+  padding: 1rem;
+  color: #17233b;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.sortable-table th,
+.sortable-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid #e8edf4;
+  text-align: left;
+}
+
+.sortable-table thead th {
+  background: #f3f6fb;
+  color: #526079;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.sortable-table thead th span.sort-arrow {
+  display: inline-flex;
+  margin-left: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.sortable-table thead th span.sort-arrow.asc {
+  color: #dc2626;
+}
+
+.sortable-table thead th span.sort-arrow.desc {
+  color: #16a34a;
+}
+
+.sortable-table tbody tr {
+  transition: background-color 150ms ease;
+}
+
+.sortable-table tbody tr:hover {
+  background: #f7f9fd;
+}
+
+.sortable-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.margin-top{
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .sortable-table {
+    font-size: 0.9rem;
+  }
+
+  .sortable-table th,
+  .sortable-table td {
+    padding: 0.7rem;
+  }
+}
