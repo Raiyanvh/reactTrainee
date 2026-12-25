@@ -1,0 +1,18 @@
+:root{
+  --bg: lightgreen;
+  --text: black;
+}
+
+:root[data-theme= "dark"]{
+  --bg: black;
+  --text: lightgreen;
+}
+
+.container{
+  width: min(100% - 24px, 1000px);
+  margin: 0 auto;
+  height: 90vh;
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 10px 30px;
+}
